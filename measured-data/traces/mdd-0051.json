@@ -1,0 +1,214 @@
+{
+ "case_id": "mdd-0051",
+ "companyId": "quillbase",
+ "companyName": "Quillbase",
+ "roleTitle": "Director, Product - Knowledge Graph",
+ "sectionId": "role_origin",
+ "tier": 2,
+ "generatedAt": "2026-10-14T10:00:00Z",
+ "models": {
+  "writer": "strong-model",
+  "verifier": "strong-model",
+  "planner": "mid-model"
+ },
+ "cost": {
+  "usd": 1.5,
+  "modelCalls": 48
+ },
+ "plan": [
+  {
+   "id": "q1",
+   "question": "Research question 1 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q2",
+   "question": "Research question 2 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q3",
+   "question": "Research question 3 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q4",
+   "question": "Research question 4 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q5",
+   "question": "Research question 5 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q6",
+   "question": "Research question 6 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q7",
+   "question": "Research question 7 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q8",
+   "question": "Research question 8 for role_origin",
+   "answered": false
+  },
+  {
+   "id": "q9",
+   "question": "Research question 9 for role_origin",
+   "answered": false
+  }
+ ],
+ "section": {
+  "id": "role_origin",
+  "title": "Role Origin",
+  "summary": "Role Origin for Quillbase.",
+  "claims": [
+   {
+    "id": "c1",
+    "factType": "role",
+    "factKey": "role_origin-role-1",
+    "role": "canonical",
+    "statement": "The Director, Product - Knowledge Graph role sits in the Knowledge Graph team.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s1_c1",
+      "sourceId": "s1",
+      "url": "https://quillbase.io/role_origin/s1",
+      "quote": "The role sits in the Knowledge Graph team and reports to the VP of Product.",
+      "publishedAt": "2026-09-15"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Knowledge Graph role is worth pursuing."
+   },
+   {
+    "id": "c2",
+    "factType": "role",
+    "factKey": "role_origin-role-2",
+    "role": "canonical",
+    "statement": "The Director, Product - Knowledge Graph role is a reorg created position.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s2_c1",
+      "sourceId": "s2",
+      "url": "https://news.example-8.test/role_origin/s2",
+      "quote": "This is a reorg created position on the Knowledge Graph team.",
+      "publishedAt": null
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Knowledge Graph role is worth pursuing."
+   },
+   {
+    "id": "c3",
+    "factType": "strategy",
+    "factKey": "role_origin-strategy-3",
+    "role": "canonical",
+    "statement": "Quillbase will likely prioritize retention over new logos in 2026.",
+    "label": "inference",
+    "evidence": [
+     {
+      "chunkId": "s3_c1",
+      "sourceId": "s3",
+      "url": "https://quillbase.io/role_origin/s3",
+      "quote": "Retention is one of our three priorities for 2026.",
+      "publishedAt": "2026-03-11"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Knowledge Graph role is worth pursuing.",
+    "reasoning": "Retention is named as a priority and growth has slowed."
+   },
+   {
+    "id": "c4",
+    "factType": "role",
+    "factKey": "role_origin-oq-1",
+    "role": "canonical",
+    "statement": "Who does the Knowledge Graph team report to after the 2026 reorganization?",
+    "label": "open_question",
+    "evidence": [],
+    "confidence": "low",
+    "resolvesWith": "Ask the recruiter for the current org chart."
+   }
+  ],
+  "coverage": {
+   "questionsAsked": 9,
+   "questionsAnswered": 7,
+   "chunksRetrieved": 84,
+   "unresolvedQuestions": [
+    "Unresolved question 1",
+    "Unresolved question 2"
+   ],
+   "sufficiency": "partial"
+  },
+  "verification": {
+   "rounds": 2,
+   "claimsChecked": 4,
+   "claimsRejected": 0,
+   "passed": true
+  }
+ },
+ "chunks": {
+  "s1_c1": "Context sentence. The role sits in the Knowledge Graph team and reports to the VP of Product. Further detail follows.",
+  "s2_c1": "Context sentence. This is a reorg created position on the Knowledge Graph team. Further detail follows.",
+  "s3_c1": "Context sentence. Retention is one of our three priorities for 2026. Further detail follows."
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://quillbase.io/role_origin/s1",
+   "title": "Quillbase role origin source s1",
+   "publishedAt": "2026-09-15",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s2",
+   "url": "https://news.example-8.test/role_origin/s2",
+   "title": "Quillbase role origin source s2",
+   "publishedAt": null,
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s3",
+   "url": "https://quillbase.io/role_origin/s3",
+   "title": "Quillbase role origin source s3",
+   "publishedAt": "2026-03-11",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  }
+ ],
+ "spans": [
+  {
+   "name": "plan",
+   "status": "ok"
+  },
+  {
+   "name": "research",
+   "status": "ok",
+   "iterations": 3,
+   "termination": "answered"
+  },
+  {
+   "name": "write_claims",
+   "status": "ok"
+  },
+  {
+   "name": "verify",
+   "status": "ok",
+   "rounds": 2
+  },
+  {
+   "name": "handoff",
+   "status": "ok"
+  }
+ ],
+ "excerptsOnly": true
+}

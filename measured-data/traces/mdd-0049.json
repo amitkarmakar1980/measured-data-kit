@@ -1,0 +1,274 @@
+{
+ "case_id": "mdd-0049",
+ "companyId": "pellmont-retail",
+ "companyName": "Pellmont Retail Tech",
+ "roleTitle": "Principal PM, Checkout",
+ "sectionId": "trajectory_and_health",
+ "tier": 1,
+ "generatedAt": "2026-10-14T10:00:00Z",
+ "models": {
+  "writer": "strong-model",
+  "verifier": "strong-model",
+  "planner": "mid-model"
+ },
+ "cost": {
+  "usd": 1.77,
+  "modelCalls": 66
+ },
+ "plan": [
+  {
+   "id": "q1",
+   "question": "Research question 1 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q2",
+   "question": "Research question 2 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q3",
+   "question": "Research question 3 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q4",
+   "question": "Research question 4 for trajectory_and_health",
+   "answered": false
+  },
+  {
+   "id": "q5",
+   "question": "Research question 5 for trajectory_and_health",
+   "answered": false
+  },
+  {
+   "id": "q6",
+   "question": "Research question 6 for trajectory_and_health",
+   "answered": false
+  },
+  {
+   "id": "q7",
+   "question": "Research question 7 for trajectory_and_health",
+   "answered": false
+  },
+  {
+   "id": "q8",
+   "question": "Research question 8 for trajectory_and_health",
+   "answered": false
+  },
+  {
+   "id": "q9",
+   "question": "Research question 9 for trajectory_and_health",
+   "answered": false
+  }
+ ],
+ "section": {
+  "id": "trajectory_and_health",
+  "title": "Trajectory And Health",
+  "summary": "Trajectory And Health for Pellmont Retail Tech.",
+  "claims": [
+   {
+    "id": "c1",
+    "factType": "event",
+    "factKey": "headline-event",
+    "role": "canonical",
+    "statement": "Pellmont Retail Tech announced revenue of $380M in 2025.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s1_c1",
+      "sourceId": "s1",
+      "url": "https://pellmont.com/trajectory_and_health/s1",
+      "quote": "Last quarter Pellmont Retail Tech announced revenue of $380M in 2025, the filing shows.",
+      "publishedAt": "2026-09-15"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Checkout role is worth pursuing."
+   },
+   {
+    "id": "c2",
+    "factType": "financials",
+    "factKey": "trajectory_and_health-financials-2",
+    "role": "canonical",
+    "statement": "Revenue growth at Pellmont Retail Tech slowed to 6% year over year.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s2_c1",
+      "sourceId": "s2",
+      "url": "https://pellmont.com/trajectory_and_health/s2",
+      "quote": "Revenue growth slowed to 6% year over year as customers delayed renewals.",
+      "publishedAt": null
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Checkout role is worth pursuing."
+   },
+   {
+    "id": "c3",
+    "factType": "risk",
+    "factKey": "trajectory_and_health-risk-3",
+    "role": "canonical",
+    "statement": "Pellmont Retail Tech depends on its top 10 customers for 31% of revenue.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s3_c1",
+      "sourceId": "s3",
+      "url": "https://news.example-8.test/trajectory_and_health/s3",
+      "quote": "Our top 10 customers accounted for 31% of revenue in the year.",
+      "publishedAt": null
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Checkout role is worth pursuing."
+   },
+   {
+    "id": "c4",
+    "factType": "scale",
+    "factKey": "trajectory_and_health-scale-4",
+    "role": "canonical",
+    "statement": "Pellmont Retail Tech has about 1,900 employees.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s4_c1",
+      "sourceId": "s4",
+      "url": "https://news.example-4.test/trajectory_and_health/s4",
+      "quote": "The company now has about 1,900 employees.",
+      "publishedAt": "2023-05-02"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Checkout role is worth pursuing."
+   },
+   {
+    "id": "c5",
+    "factType": "strategy",
+    "factKey": "trajectory_and_health-strategy-5",
+    "role": "canonical",
+    "statement": "Pellmont Retail Tech will likely prioritize retention over new logos in 2026.",
+    "label": "inference",
+    "evidence": [
+     {
+      "chunkId": "s5_c1",
+      "sourceId": "s5",
+      "url": "https://pellmont.com/trajectory_and_health/s5",
+      "quote": "Retention is one of our three priorities for 2026.",
+      "publishedAt": "2026-07-08"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Checkout role is worth pursuing.",
+    "reasoning": "Retention is named as a priority and growth has slowed."
+   },
+   {
+    "id": "c6",
+    "factType": "role",
+    "factKey": "trajectory_and_health-oq-1",
+    "role": "canonical",
+    "statement": "Who does the Checkout team report to after the 2026 reorganization?",
+    "label": "open_question",
+    "evidence": [],
+    "confidence": "low",
+    "resolvesWith": "Ask the recruiter for the current org chart."
+   }
+  ],
+  "coverage": {
+   "questionsAsked": 9,
+   "questionsAnswered": 3,
+   "chunksRetrieved": 100,
+   "unresolvedQuestions": [
+    "Unresolved question 1",
+    "Unresolved question 2",
+    "Unresolved question 3",
+    "Unresolved question 4",
+    "Unresolved question 5",
+    "Unresolved question 6"
+   ],
+   "sufficiency": "thin"
+  },
+  "verification": {
+   "rounds": 3,
+   "claimsChecked": 6,
+   "claimsRejected": 0,
+   "passed": true
+  }
+ },
+ "chunks": {
+  "s1_c1": "Context sentence. Last quarter Pellmont Retail Tech announced revenue of $380M in 2025, the filing shows. Further detail follows.",
+  "s2_c1": "Context sentence. Revenue growth slowed to 6% year over year as customers delayed renewals. Further detail follows.",
+  "s3_c1": "Context sentence. Our top 10 customers accounted for 31% of revenue in the year. Further detail follows.",
+  "s4_c1": "Context sentence. The company now has about 1,900 employees. Further detail follows.",
+  "s5_c1": "Context sentence. Retention is one of our three priorities for 2026. Further detail follows."
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://pellmont.com/trajectory_and_health/s1",
+   "title": "Pellmont Retail Tech trajectory and health source s1",
+   "publishedAt": "2026-09-15",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s2",
+   "url": "https://pellmont.com/trajectory_and_health/s2",
+   "title": "Pellmont Retail Tech trajectory and health source s2",
+   "publishedAt": null,
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s3",
+   "url": "https://news.example-8.test/trajectory_and_health/s3",
+   "title": "Pellmont Retail Tech trajectory and health source s3",
+   "publishedAt": null,
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s4",
+   "url": "https://news.example-4.test/trajectory_and_health/s4",
+   "title": "Pellmont Retail Tech trajectory and health source s4",
+   "publishedAt": "2023-05-02",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s5",
+   "url": "https://pellmont.com/trajectory_and_health/s5",
+   "title": "Pellmont Retail Tech trajectory and health source s5",
+   "publishedAt": "2026-07-08",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  }
+ ],
+ "spans": [
+  {
+   "name": "plan",
+   "status": "ok"
+  },
+  {
+   "name": "research",
+   "status": "ok",
+   "iterations": 3,
+   "termination": "dollar_cap"
+  },
+  {
+   "name": "write_claims",
+   "status": "ok"
+  },
+  {
+   "name": "verify",
+   "status": "ok",
+   "rounds": 3
+  },
+  {
+   "name": "handoff",
+   "status": "ok"
+  }
+ ],
+ "excerptsOnly": true
+}

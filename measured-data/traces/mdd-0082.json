@@ -1,0 +1,320 @@
+{
+ "case_id": "mdd-0082",
+ "companyId": "saltmarsh-bio",
+ "companyName": "Saltmarsh Bio",
+ "roleTitle": "Director, Lab Data Products",
+ "sectionId": "product_and_customers",
+ "tier": 1,
+ "generatedAt": "2026-10-14T10:00:00Z",
+ "models": {
+  "writer": "strong-model",
+  "verifier": "strong-model",
+  "planner": "mid-model"
+ },
+ "cost": {
+  "usd": 1.95,
+  "modelCalls": 70
+ },
+ "plan": [
+  {
+   "id": "q1",
+   "question": "Research question 1 for product_and_customers",
+   "answered": true
+  },
+  {
+   "id": "q2",
+   "question": "Research question 2 for product_and_customers",
+   "answered": true
+  },
+  {
+   "id": "q3",
+   "question": "Research question 3 for product_and_customers",
+   "answered": true
+  },
+  {
+   "id": "q4",
+   "question": "Research question 4 for product_and_customers",
+   "answered": true
+  },
+  {
+   "id": "q5",
+   "question": "Research question 5 for product_and_customers",
+   "answered": true
+  },
+  {
+   "id": "q6",
+   "question": "Research question 6 for product_and_customers",
+   "answered": true
+  },
+  {
+   "id": "q7",
+   "question": "Research question 7 for product_and_customers",
+   "answered": true
+  },
+  {
+   "id": "q8",
+   "question": "Research question 8 for product_and_customers",
+   "answered": false
+  }
+ ],
+ "section": {
+  "id": "product_and_customers",
+  "title": "Product And Customers",
+  "summary": "Product And Customers for Saltmarsh Bio.",
+  "claims": [
+   {
+    "id": "c1",
+    "factType": "product",
+    "factKey": "product_and_customers-product-1",
+    "role": "canonical",
+    "statement": "Saltmarsh Bio's main product is lab-data software for small biotech teams.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s1_c1",
+      "sourceId": "s1",
+      "url": "https://news.example-5.test/product_and_customers/s1",
+      "quote": "Our main product is lab-data software for small biotech teams.",
+      "publishedAt": null
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Lab Data role is worth pursuing."
+   },
+   {
+    "id": "c2",
+    "factType": "market",
+    "factKey": "product_and_customers-market-2",
+    "role": "canonical",
+    "statement": "Saltmarsh Bio sells mainly to customers in North America.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s2_c1",
+      "sourceId": "s2",
+      "url": "https://news.example-7.test/product_and_customers/s2",
+      "quote": "Most of our customers are in North America, with a small presence in the UK.",
+      "publishedAt": "2026-05-20"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Lab Data role is worth pursuing."
+   },
+   {
+    "id": "c3",
+    "factType": "pricing",
+    "factKey": "product_and_customers-pricing-3",
+    "role": "canonical",
+    "statement": "Saltmarsh Bio prices per location per year.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s3_c1",
+      "sourceId": "s3",
+      "url": "https://saltmarshbio.com/product_and_customers/s3",
+      "quote": "Pricing is per location per year, with a minimum of five locations.",
+      "publishedAt": "2026-05-20"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Lab Data role is worth pursuing."
+   },
+   {
+    "id": "c4",
+    "factType": "scale",
+    "factKey": "product_and_customers-scale-4",
+    "role": "canonical",
+    "statement": "Saltmarsh Bio has about 210 employees.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s4_c1",
+      "sourceId": "s4",
+      "url": "https://news.example-5.test/product_and_customers/s4",
+      "quote": "The company now has about 210 employees.",
+      "publishedAt": "2023-05-02"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Lab Data role is worth pursuing."
+   },
+   {
+    "id": "c5",
+    "factType": "strategy",
+    "factKey": "product_and_customers-strategy-5",
+    "role": "canonical",
+    "statement": "Saltmarsh Bio will likely prioritize retention over new logos in 2026.",
+    "label": "inference",
+    "evidence": [
+     {
+      "chunkId": "s5_c1",
+      "sourceId": "s5",
+      "url": "https://saltmarshbio.com/product_and_customers/s5",
+      "quote": "Retention is one of our three priorities for 2026.",
+      "publishedAt": "2026-07-08"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Lab Data role is worth pursuing.",
+    "reasoning": "Retention is named as a priority and growth has slowed."
+   },
+   {
+    "id": "c6",
+    "factType": "strategy",
+    "factKey": "product_and_customers-strategy-6",
+    "role": "canonical",
+    "statement": "Saltmarsh Bio sells to every large customer in its market.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s6_c1",
+      "sourceId": "s6",
+      "url": "https://saltmarshbio.com/product_and_customers/s6",
+      "quote": "Most of our customers are in North America, with a small presence in the UK.",
+      "publishedAt": "2026-10-02"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Lab Data role is worth pursuing."
+   },
+   {
+    "id": "c7",
+    "factType": "event",
+    "factKey": "headline-event",
+    "role": "canonical",
+    "statement": "Saltmarsh Bio announced a Series B round of $40M in 2025.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s7_c1",
+      "sourceId": "s7",
+      "url": "https://saltmarshbio.com/product_and_customers/s7",
+      "quote": "Last quarter Saltmarsh Bio announced a Series B round of $40M in 2025, the filing shows.",
+      "publishedAt": "2026-03-11"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Lab Data role is worth pursuing."
+   },
+   {
+    "id": "c8",
+    "factType": "role",
+    "factKey": "product_and_customers-oq-1",
+    "role": "canonical",
+    "statement": "Who does the Lab Data team report to after the 2026 reorganization?",
+    "label": "open_question",
+    "evidence": [],
+    "confidence": "low",
+    "resolvesWith": "Ask the recruiter for the current org chart."
+   }
+  ],
+  "coverage": {
+   "questionsAsked": 8,
+   "questionsAnswered": 7,
+   "chunksRetrieved": 266,
+   "unresolvedQuestions": [
+    "Unresolved question 1"
+   ],
+   "sufficiency": "strong"
+  },
+  "verification": {
+   "rounds": 1,
+   "claimsChecked": 9,
+   "claimsRejected": 1,
+   "passed": true
+  }
+ },
+ "chunks": {
+  "s1_c1": "Context sentence. Our main product is lab-data software for small biotech teams. Further detail follows.",
+  "s2_c1": "Context sentence. Most of our customers are in North America, with a small presence in the UK. Further detail follows.",
+  "s3_c1": "Context sentence. Pricing is per location per year, with a minimum of five locations. Further detail follows.",
+  "s4_c1": "Context sentence. The company now has about 210 employees. Further detail follows.",
+  "s5_c1": "Context sentence. Retention is one of our three priorities for 2026. Further detail follows.",
+  "s6_c1": "Context sentence. Most of our customers are in North America, with a small presence in the UK. Further detail follows.",
+  "s7_c1": "Context sentence. Last quarter Saltmarsh Bio announced a Series B round of $40M in 2025, the filing shows. Further detail follows."
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://news.example-5.test/product_and_customers/s1",
+   "title": "Saltmarsh Bio product and customers source s1",
+   "publishedAt": null,
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s2",
+   "url": "https://news.example-7.test/product_and_customers/s2",
+   "title": "Saltmarsh Bio product and customers source s2",
+   "publishedAt": "2026-05-20",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s3",
+   "url": "https://saltmarshbio.com/product_and_customers/s3",
+   "title": "Saltmarsh Bio product and customers source s3",
+   "publishedAt": "2026-05-20",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s4",
+   "url": "https://news.example-5.test/product_and_customers/s4",
+   "title": "Saltmarsh Bio product and customers source s4",
+   "publishedAt": "2023-05-02",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s5",
+   "url": "https://saltmarshbio.com/product_and_customers/s5",
+   "title": "Saltmarsh Bio product and customers source s5",
+   "publishedAt": "2026-07-08",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s6",
+   "url": "https://saltmarshbio.com/product_and_customers/s6",
+   "title": "Saltmarsh Bio product and customers source s6",
+   "publishedAt": "2026-10-02",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s7",
+   "url": "https://saltmarshbio.com/product_and_customers/s7",
+   "title": "Saltmarsh Bio product and customers source s7",
+   "publishedAt": "2026-03-11",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  }
+ ],
+ "spans": [
+  {
+   "name": "plan",
+   "status": "ok"
+  },
+  {
+   "name": "research",
+   "status": "ok",
+   "iterations": 3,
+   "termination": "answered"
+  },
+  {
+   "name": "write_claims",
+   "status": "ok"
+  },
+  {
+   "name": "verify",
+   "status": "ok",
+   "rounds": 1
+  },
+  {
+   "name": "handoff",
+   "status": "ok"
+  }
+ ],
+ "excerptsOnly": true
+}

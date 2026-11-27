@@ -1,0 +1,274 @@
+{
+ "case_id": "mdd-0022",
+ "companyId": "marrow-finch",
+ "companyName": "Marrow & Finch Software",
+ "roleTitle": "Senior PM, Payments Integrations",
+ "sectionId": "trajectory_and_health",
+ "tier": 1,
+ "generatedAt": "2026-10-14T10:00:00Z",
+ "models": {
+  "writer": "strong-model",
+  "verifier": "strong-model",
+  "planner": "mid-model"
+ },
+ "cost": {
+  "usd": 1.83,
+  "modelCalls": 59
+ },
+ "plan": [
+  {
+   "id": "q1",
+   "question": "Research question 1 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q2",
+   "question": "Research question 2 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q3",
+   "question": "Research question 3 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q4",
+   "question": "Research question 4 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q5",
+   "question": "Research question 5 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q6",
+   "question": "Research question 6 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q7",
+   "question": "Research question 7 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q8",
+   "question": "Research question 8 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q9",
+   "question": "Research question 9 for trajectory_and_health",
+   "answered": true
+  },
+  {
+   "id": "q10",
+   "question": "Research question 10 for trajectory_and_health",
+   "answered": false
+  }
+ ],
+ "section": {
+  "id": "trajectory_and_health",
+  "title": "Trajectory And Health",
+  "summary": "Trajectory And Health for Marrow & Finch Software.",
+  "claims": [
+   {
+    "id": "c1",
+    "factType": "event",
+    "factKey": "headline-event",
+    "role": "canonical",
+    "statement": "Marrow & Finch Software announced a private-equity buyout in 2023.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s1_c1",
+      "sourceId": "s1",
+      "url": "https://marrowfinch.com/trajectory_and_health/s1",
+      "quote": "Last quarter Marrow & Finch Software announced a private-equity buyout in 2023, the filing shows.",
+      "publishedAt": null
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Integrations role is worth pursuing."
+   },
+   {
+    "id": "c2",
+    "factType": "financials",
+    "factKey": "trajectory_and_health-financials-2",
+    "role": "canonical",
+    "statement": "Revenue growth at Marrow & Finch Software slowed to 6% year over year.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s2_c1",
+      "sourceId": "s2",
+      "url": "https://news.example-2.test/trajectory_and_health/s2",
+      "quote": "Revenue growth slowed to 6% year over year as customers delayed renewals.",
+      "publishedAt": "2026-09-15"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Integrations role is worth pursuing."
+   },
+   {
+    "id": "c3",
+    "factType": "risk",
+    "factKey": "trajectory_and_health-risk-3",
+    "role": "canonical",
+    "statement": "Marrow & Finch Software depends on its top 10 customers for 31% of revenue.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s3_c1",
+      "sourceId": "s3",
+      "url": "https://news.example-5.test/trajectory_and_health/s3",
+      "quote": "Our top 10 customers accounted for 31% of revenue in the year.",
+      "publishedAt": "2026-09-15"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Integrations role is worth pursuing."
+   },
+   {
+    "id": "c4",
+    "factType": "strategy",
+    "factKey": "trajectory_and_health-strategy-4",
+    "role": "canonical",
+    "statement": "Marrow & Finch Software will likely prioritize retention over new logos in 2026.",
+    "label": "inference",
+    "evidence": [
+     {
+      "chunkId": "s4_c1",
+      "sourceId": "s4",
+      "url": "https://news.example-9.test/trajectory_and_health/s4",
+      "quote": "Retention is one of our three priorities for 2026.",
+      "publishedAt": "2026-03-11"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Integrations role is worth pursuing.",
+    "reasoning": "Retention is named as a priority and growth has slowed."
+   },
+   {
+    "id": "c5",
+    "factType": "risk",
+    "factKey": "trajectory_and_health-risk-5",
+    "role": "canonical",
+    "statement": "Marrow & Finch Software is likely to cut prices next year, which suggests margin pressure.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s5_c1",
+      "sourceId": "s5",
+      "url": "https://news.example-1.test/trajectory_and_health/s5",
+      "quote": "Two competitors cut list prices this year.",
+      "publishedAt": "2026-03-11"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Integrations role is worth pursuing."
+   },
+   {
+    "id": "c6",
+    "factType": "role",
+    "factKey": "trajectory_and_health-oq-1",
+    "role": "canonical",
+    "statement": "Who does the Integrations team report to after the 2026 reorganization?",
+    "label": "open_question",
+    "evidence": [],
+    "confidence": "low",
+    "resolvesWith": "Ask the recruiter for the current org chart."
+   }
+  ],
+  "coverage": {
+   "questionsAsked": 10,
+   "questionsAnswered": 9,
+   "chunksRetrieved": 140,
+   "unresolvedQuestions": [
+    "Unresolved question 1"
+   ],
+   "sufficiency": "strong"
+  },
+  "verification": {
+   "rounds": 1,
+   "claimsChecked": 9,
+   "claimsRejected": 3,
+   "passed": true
+  }
+ },
+ "chunks": {
+  "s1_c1": "Context sentence. Last quarter Marrow & Finch Software announced a private-equity buyout in 2023, the filing shows. Further detail follows.",
+  "s2_c1": "Context sentence. Revenue growth slowed to 6% year over year as customers delayed renewals. Further detail follows.",
+  "s3_c1": "Context sentence. Our top 10 customers accounted for 31% of revenue in the year. Further detail follows.",
+  "s4_c1": "Context sentence. Retention is one of our three priorities for 2026. Further detail follows.",
+  "s5_c1": "Context sentence. Two competitors cut list prices this year. Further detail follows."
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://marrowfinch.com/trajectory_and_health/s1",
+   "title": "Marrow & Finch Software trajectory and health source s1",
+   "publishedAt": null,
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s2",
+   "url": "https://news.example-2.test/trajectory_and_health/s2",
+   "title": "Marrow & Finch Software trajectory and health source s2",
+   "publishedAt": "2026-09-15",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s3",
+   "url": "https://news.example-5.test/trajectory_and_health/s3",
+   "title": "Marrow & Finch Software trajectory and health source s3",
+   "publishedAt": "2026-09-15",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s4",
+   "url": "https://news.example-9.test/trajectory_and_health/s4",
+   "title": "Marrow & Finch Software trajectory and health source s4",
+   "publishedAt": "2026-03-11",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s5",
+   "url": "https://news.example-1.test/trajectory_and_health/s5",
+   "title": "Marrow & Finch Software trajectory and health source s5",
+   "publishedAt": "2026-03-11",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  }
+ ],
+ "spans": [
+  {
+   "name": "plan",
+   "status": "ok"
+  },
+  {
+   "name": "research",
+   "status": "ok",
+   "iterations": 1,
+   "termination": "answered"
+  },
+  {
+   "name": "write_claims",
+   "status": "ok"
+  },
+  {
+   "name": "verify",
+   "status": "ok",
+   "rounds": 1
+  },
+  {
+   "name": "handoff",
+   "status": "ok"
+  }
+ ],
+ "excerptsOnly": true
+}

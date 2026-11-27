@@ -1,0 +1,241 @@
+{
+ "case_id": "mdd-0017",
+ "companyId": "corvane-health",
+ "companyName": "Corvane Health",
+ "roleTitle": "Director of Product, Care Navigation",
+ "sectionId": "operating_culture",
+ "tier": 1,
+ "generatedAt": "2026-10-14T10:00:00Z",
+ "models": {
+  "writer": "strong-model",
+  "verifier": "strong-model",
+  "planner": "mid-model"
+ },
+ "cost": {
+  "usd": 1.78,
+  "modelCalls": 55
+ },
+ "plan": [
+  {
+   "id": "q1",
+   "question": "Research question 1 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q2",
+   "question": "Research question 2 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q3",
+   "question": "Research question 3 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q4",
+   "question": "Research question 4 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q5",
+   "question": "Research question 5 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q6",
+   "question": "Research question 6 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q7",
+   "question": "Research question 7 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q8",
+   "question": "Research question 8 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q9",
+   "question": "Research question 9 for operating_culture",
+   "answered": false
+  }
+ ],
+ "section": {
+  "id": "operating_culture",
+  "title": "Operating Culture",
+  "summary": "Operating Culture for Corvane Health.",
+  "claims": [
+   {
+    "id": "c1",
+    "factType": "culture",
+    "factKey": "operating_culture-culture-1",
+    "role": "canonical",
+    "statement": "Corvane Health describes itself as a written-memo culture.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s1_c1",
+      "sourceId": "s1",
+      "url": "https://corvanehealth.com/operating_culture/s1",
+      "quote": "We make decisions in writing; most proposals start as a two-page memo.",
+      "publishedAt": "2026-07-08"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Care Navigation role is worth pursuing."
+   },
+   {
+    "id": "c2",
+    "factType": "culture",
+    "factKey": "operating_culture-culture-2",
+    "role": "canonical",
+    "statement": "Employee reviews mention frequent reorganizations at Corvane Health.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s2_c1",
+      "sourceId": "s2",
+      "url": "https://corvanehealth.com/operating_culture/s2",
+      "quote": "Several reviewers mention two reorganizations in 18 months.",
+      "publishedAt": null
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Care Navigation role is worth pursuing."
+   },
+   {
+    "id": "c3",
+    "factType": "scale",
+    "factKey": "operating_culture-scale-3",
+    "role": "canonical",
+    "statement": "Corvane Health has about 1,300 employees.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s3_c1",
+      "sourceId": "s3",
+      "url": "https://news.example-5.test/operating_culture/s3",
+      "quote": "The company now has about 1,300 employees.",
+      "publishedAt": "2023-05-02"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Care Navigation role is worth pursuing."
+   },
+   {
+    "id": "c4",
+    "factType": "strategy",
+    "factKey": "operating_culture-strategy-4",
+    "role": "canonical",
+    "statement": "Corvane Health will likely prioritize retention over new logos in 2026.",
+    "label": "inference",
+    "evidence": [
+     {
+      "chunkId": "s4_c1",
+      "sourceId": "s4",
+      "url": "https://corvanehealth.com/operating_culture/s4",
+      "quote": "Retention is one of our three priorities for 2026.",
+      "publishedAt": "2026-05-20"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Care Navigation role is worth pursuing.",
+    "reasoning": "Retention is named as a priority and growth has slowed."
+   },
+   {
+    "id": "c5",
+    "factType": "role",
+    "factKey": "operating_culture-oq-1",
+    "role": "canonical",
+    "statement": "Who does the Care Navigation team report to after the 2026 reorganization?",
+    "label": "open_question",
+    "evidence": [],
+    "confidence": "low",
+    "resolvesWith": "Ask the recruiter for the current org chart."
+   }
+  ],
+  "coverage": {
+   "questionsAsked": 9,
+   "questionsAnswered": 8,
+   "chunksRetrieved": 80,
+   "unresolvedQuestions": [
+    "Unresolved question 1"
+   ],
+   "sufficiency": "strong"
+  },
+  "verification": {
+   "rounds": 2,
+   "claimsChecked": 7,
+   "claimsRejected": 2,
+   "passed": true
+  }
+ },
+ "chunks": {
+  "s1_c1": "Context sentence. We make decisions in writing; most proposals start as a two-page memo. Further detail follows.",
+  "s2_c1": "Context sentence. Several reviewers mention two reorganizations in 18 months. Further detail follows.",
+  "s3_c1": "Context sentence. The company now has about 1,300 employees. Further detail follows.",
+  "s4_c1": "Context sentence. Retention is one of our three priorities for 2026. Further detail follows."
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://corvanehealth.com/operating_culture/s1",
+   "title": "Corvane Health operating culture source s1",
+   "publishedAt": "2026-07-08",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s2",
+   "url": "https://corvanehealth.com/operating_culture/s2",
+   "title": "Corvane Health operating culture source s2",
+   "publishedAt": null,
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s3",
+   "url": "https://news.example-5.test/operating_culture/s3",
+   "title": "Corvane Health operating culture source s3",
+   "publishedAt": "2023-05-02",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s4",
+   "url": "https://corvanehealth.com/operating_culture/s4",
+   "title": "Corvane Health operating culture source s4",
+   "publishedAt": "2026-05-20",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  }
+ ],
+ "spans": [
+  {
+   "name": "plan",
+   "status": "ok"
+  },
+  {
+   "name": "research",
+   "status": "ok",
+   "iterations": 3,
+   "termination": "answered"
+  },
+  {
+   "name": "write_claims",
+   "status": "ok"
+  },
+  {
+   "name": "verify",
+   "status": "ok",
+   "rounds": 2
+  },
+  {
+   "name": "handoff",
+   "status": "ok"
+  }
+ ],
+ "excerptsOnly": true
+}

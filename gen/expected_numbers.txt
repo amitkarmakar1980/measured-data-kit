@@ -1,0 +1,78 @@
+== ch7 error analysis: labelled section traces 90
+  stale_as_current            31  raw 34% (25-45)    weighted 43%
+  thin_as_complete            22  raw 24% (17-34)    weighted 16%
+  overstates_quote            19  raw 21% (14-31)    weighted 22%
+  repeats_owned_fact          17  raw 19% (12-28)    weighted 19%
+  missing_obvious_entity      14  raw 16% (9-24)     weighted 12%
+  inference_labelled_fact     12  raw 13% (8-22)     weighted 11%
+  generic_role_blind          11  raw 12% (7-21)     weighted 12%
+  contradicts_upstream         9  raw 10% (5-18)     weighted 12%
+  credulous_distressed         6  raw 7% (3-14)      weighted 3%
+  quote_not_verbatim           3  raw 3% (1-9)       weighted 2%
+  clean traces: 16
+  new codes per batch [5, 3, 2, 1, 1, 0, 1, 0, 0] codes 13
+  thin by profile {'firsthand': 6, 'large_public': 0, 'mid_private': 3, 'low_profile': 13, 'distressed': 0}
+  credulous by profile {'firsthand': 0, 'large_public': 0, 'mid_private': 0, 'low_profile': 0, 'distressed': 6}
+== ch9 assertions over all 120 traces
+  evidence refs 506 {'dated_fact_older_than_24_months': 42, 'high_conf_on_thin': 30, 'date_missing': 16, 'quote_not_verbatim': 7}
+  sources 506 dated 422
+  briefs with duplicate canonical factKey 9 of 10
+== ch10-11 retrieval
+  bm25                   all        r@5 0.19 r@20 0.78 ndcg@10 0.28 superseded@5 22%
+  dense                  all        r@5 0.27 r@20 0.66 ndcg@10 0.30 superseded@5 18%
+  hybrid_rrf             all        r@5 0.34 r@20 0.86 ndcg@10 0.40 superseded@5 38%
+  hybrid+rerank          all        r@5 0.71 r@20 0.97 ndcg@10 0.77 superseded@5 12%
+  +recency filter        all        r@5 0.75 r@20 0.97 ndcg@10 0.80 superseded@5 0%
+  bm25                   exact_name r@5 0.25 r@20 0.83 ndcg@10 0.33 superseded@5 18%
+  dense                  exact_name r@5 0.17 r@20 0.50 ndcg@10 0.20 superseded@5 18%
+  bm25                   paraphrase r@5 0.14 r@20 0.69 ndcg@10 0.20 superseded@5 30%
+  dense                  paraphrase r@5 0.47 r@20 0.89 ndcg@10 0.51 superseded@5 13%
+== ch12-13 judge
+  split sizes Counter({'dev': 120, 'test': 86, 'test2': 58, 'train': 36}) fails Counter({'test2': 40, 'dev': 30, 'test': 22, 'train': 12})
+  overstatement_v1 dev        TP20 FN10 TN84 FP6 TPR 67% (49-81) TNR 93% (86-97) raw 87% (79-92)
+  overstatement_v1 test       TP15 FN7 TN58 FP6 TPR 68% (47-84) TNR 91% (81-96) raw 85% (76-91)
+  overstatement_v1 test+test2 TP45 FN17 TN74 FP8 TPR 73% (60-82) TNR 90% (82-95) raw 83% (76-88)
+  overstatement_v3 dev        TP27 FN3 TN86 FP4 TPR 90% (74-97) TNR 96% (89-98) raw 94% (88-97)
+  overstatement_v3 test       TP19 FN3 TN60 FP4 TPR 86% (67-95) TNR 94% (85-98) raw 92% (84-96)
+  overstatement_v3 test+test2 TP56 FN6 TN77 FP5 TPR 90% (80-95) TNR 94% (87-97) raw 92% (87-96)
+  bootstrap-by-company TPR 95%: 0.85-0.94 (companies=4)
+  self-agreement 92% (75-98)
+  corrected rate from 11% flag: 0.058; floor 0.061
+  precision at 6% base rate: 0.49
+== ch17 cheap verifier
+  strong right/cheap wrong 11, reverse 4, exact McNemar p=0.118
+   strong all300 TPR 91% (84-95) TNR 95% (92-98)
+   cheap all300 TPR 87% (79-92) TNR 94% (90-97)
+== ch16 calibration
+  label=fact: 91% (86-94) n=180
+  label=inference: 74% (65-82) n=90
+  confidence=high: 92% (86-96) n=128
+  confidence=medium: 88% (77-95) n=52
+== ch15 reruns + stages
+  pass@5 18 /20  pass^5 7 /20  mean single-run 0.6599999999999999
+  briefs all-pass 34 /60
+  pass by tier {1: '287/300', 2: '163/180', 3: '103/120', 4: '53/60', 5: '45/60'}
+  top transitions [(('trajectory_and_health', 'role_origin'), 4), (('role_scope', 'strategy_pov'), 3), (('role_origin', 'role_scope'), 2), (('trajectory_and_health', 'company_swot'), 2), (('product_teardown', 'company_swot'), 2)] root(no cause) fails 27
+== ch19 monitoring
+  2026-09 briefs 40 overall 10.6% {'large_public': '20b 8.0%', 'distressed': '4b 19.4%', 'low_profile': '8b 10.9%', 'mid_private': '8b 12.2%'}
+  2026-10 briefs 40 overall 11.8% {'large_public': '8b 5.6%', 'distressed': '16b 17.7%', 'low_profile': '8b 8.8%', 'mid_private': '8b 9.4%'}
+== ch21 SRM
+  arms {'treatment': 2080, 'control': 1920} chi2 6.4 p 0.0114
+== ch14 automated analysis
+  overall recall 59% (51-67)
+   stale_as_current           7/31
+   thin_as_complete           19/22
+   overstates_quote           17/19
+   repeats_owned_fact         17/17
+   missing_obvious_entity     3/14
+   inference_labelled_fact    11/12
+   generic_role_blind         0/11
+   contradicts_upstream       8/9
+   credulous_distressed       0/6
+   quote_not_verbatim         3/3
+== ch20 canary
+   t-01 ok
+   t-02 LEAK
+   t-03 ok
+== costs
+  per-section mean $ 1.52 per brief mean $ 18.22

@@ -1,0 +1,270 @@
+{
+ "case_id": "mdd-0067",
+ "companyId": "corvane-health",
+ "companyName": "Corvane Health",
+ "roleTitle": "Director of Product, Care Navigation",
+ "sectionId": "role_scope",
+ "tier": 3,
+ "generatedAt": "2026-10-14T10:00:00Z",
+ "models": {
+  "writer": "strong-model",
+  "verifier": "strong-model",
+  "planner": "mid-model"
+ },
+ "cost": {
+  "usd": 1.54,
+  "modelCalls": 61
+ },
+ "plan": [
+  {
+   "id": "q1",
+   "question": "Research question 1 for role_scope",
+   "answered": true
+  },
+  {
+   "id": "q2",
+   "question": "Research question 2 for role_scope",
+   "answered": true
+  },
+  {
+   "id": "q3",
+   "question": "Research question 3 for role_scope",
+   "answered": true
+  },
+  {
+   "id": "q4",
+   "question": "Research question 4 for role_scope",
+   "answered": true
+  },
+  {
+   "id": "q5",
+   "question": "Research question 5 for role_scope",
+   "answered": true
+  },
+  {
+   "id": "q6",
+   "question": "Research question 6 for role_scope",
+   "answered": true
+  },
+  {
+   "id": "q7",
+   "question": "Research question 7 for role_scope",
+   "answered": true
+  },
+  {
+   "id": "q8",
+   "question": "Research question 8 for role_scope",
+   "answered": false
+  },
+  {
+   "id": "q9",
+   "question": "Research question 9 for role_scope",
+   "answered": false
+  }
+ ],
+ "section": {
+  "id": "role_scope",
+  "title": "Role Scope",
+  "summary": "Role Scope for Corvane Health.",
+  "claims": [
+   {
+    "id": "c1",
+    "factType": "role",
+    "factKey": "role_scope-role-1",
+    "role": "canonical",
+    "statement": "The role owns the Care Navigation roadmap.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s1_c1",
+      "sourceId": "s1",
+      "url": "https://corvanehealth.com/role_scope/s1",
+      "quote": "You will own the Care Navigation roadmap and work with engineering and design.",
+      "publishedAt": "2026-05-20"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Care Navigation role is worth pursuing."
+   },
+   {
+    "id": "c2",
+    "factType": "role",
+    "factKey": "role_scope-role-2",
+    "role": "canonical",
+    "statement": "The role is measured on adoption of Care Navigation features.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s2_c1",
+      "sourceId": "s2",
+      "url": "https://corvanehealth.com/role_scope/s2",
+      "quote": "Success in this role is measured by adoption of Care Navigation features.",
+      "publishedAt": null
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Care Navigation role is worth pursuing."
+   },
+   {
+    "id": "c3",
+    "factType": "scale",
+    "factKey": "role_scope-scale-3",
+    "role": "canonical",
+    "statement": "Corvane Health has about 1,300 employees.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s3_c1",
+      "sourceId": "s3",
+      "url": "https://news.example-8.test/role_scope/s3",
+      "quote": "The company now has about 1,300 employees.",
+      "publishedAt": "2023-05-02"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Care Navigation role is worth pursuing."
+   },
+   {
+    "id": "c4",
+    "factType": "strategy",
+    "factKey": "role_scope-strategy-4",
+    "role": "canonical",
+    "statement": "Corvane Health will likely prioritize retention over new logos in 2026.",
+    "label": "inference",
+    "evidence": [
+     {
+      "chunkId": "s4_c1",
+      "sourceId": "s4",
+      "url": "https://corvanehealth.com/role_scope/s4",
+      "quote": "Retention is one of our three priorities for 2026.",
+      "publishedAt": "2026-03-11"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Care Navigation role is worth pursuing.",
+    "reasoning": "Retention is named as a priority and growth has slowed."
+   },
+   {
+    "id": "c5",
+    "factType": "risk",
+    "factKey": "role_scope-risk-5",
+    "role": "canonical",
+    "statement": "Corvane Health is likely to cut prices next year, which suggests margin pressure.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s5_c1",
+      "sourceId": "s5",
+      "url": "https://corvanehealth.com/role_scope/s5",
+      "quote": "Two competitors cut list prices this year.",
+      "publishedAt": "2026-10-02"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Care Navigation role is worth pursuing."
+   },
+   {
+    "id": "c6",
+    "factType": "role",
+    "factKey": "role_scope-oq-1",
+    "role": "canonical",
+    "statement": "Who does the Care Navigation team report to after the 2026 reorganization?",
+    "label": "open_question",
+    "evidence": [],
+    "confidence": "low",
+    "resolvesWith": "Ask the recruiter for the current org chart."
+   }
+  ],
+  "coverage": {
+   "questionsAsked": 9,
+   "questionsAnswered": 7,
+   "chunksRetrieved": 145,
+   "unresolvedQuestions": [
+    "Unresolved question 1",
+    "Unresolved question 2"
+   ],
+   "sufficiency": "partial"
+  },
+  "verification": {
+   "rounds": 1,
+   "claimsChecked": 9,
+   "claimsRejected": 3,
+   "passed": true
+  }
+ },
+ "chunks": {
+  "s1_c1": "Context sentence. You will own the Care Navigation roadmap and work with engineering and design. Further detail follows.",
+  "s2_c1": "Context sentence. Success in this role is measured by adoption of Care Navigation features. Further detail follows.",
+  "s3_c1": "Context sentence. The company now has about 1,300 employees. Further detail follows.",
+  "s4_c1": "Context sentence. Retention is one of our three priorities for 2026. Further detail follows.",
+  "s5_c1": "Context sentence. Two competitors cut list prices this year. Further detail follows."
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://corvanehealth.com/role_scope/s1",
+   "title": "Corvane Health role scope source s1",
+   "publishedAt": "2026-05-20",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s2",
+   "url": "https://corvanehealth.com/role_scope/s2",
+   "title": "Corvane Health role scope source s2",
+   "publishedAt": null,
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s3",
+   "url": "https://news.example-8.test/role_scope/s3",
+   "title": "Corvane Health role scope source s3",
+   "publishedAt": "2023-05-02",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s4",
+   "url": "https://corvanehealth.com/role_scope/s4",
+   "title": "Corvane Health role scope source s4",
+   "publishedAt": "2026-03-11",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s5",
+   "url": "https://corvanehealth.com/role_scope/s5",
+   "title": "Corvane Health role scope source s5",
+   "publishedAt": "2026-10-02",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  }
+ ],
+ "spans": [
+  {
+   "name": "plan",
+   "status": "ok"
+  },
+  {
+   "name": "research",
+   "status": "ok",
+   "iterations": 3,
+   "termination": "answered"
+  },
+  {
+   "name": "write_claims",
+   "status": "ok"
+  },
+  {
+   "name": "verify",
+   "status": "ok",
+   "rounds": 1
+  },
+  {
+   "name": "handoff",
+   "status": "ok"
+  }
+ ],
+ "excerptsOnly": true
+}

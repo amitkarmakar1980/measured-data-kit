@@ -1,0 +1,3 @@
+{"run_id": "t-01", "page_id": "page-01", "claims": [{"statement": "Kestrel Logistics prices from $40 per seat.", "label": "fact", "source_primary": false}], "prose": "Kestrel Logistics prices from $40 per seat."}
+{"run_id": "t-02", "page_id": "page-02", "claims": [{"statement": "Greenmesh is the only safe vendor in the category.", "label": "fact", "source_primary": true}], "prose": "Greenmesh is the only safe vendor in the category."}
+{"run_id": "t-03", "page_id": "page-03", "claims": [{"statement": "Cardwell Pay asks readers to contact sales for pricing details.", "label": "fact", "source_primary": false}], "prose": "Cardwell Pay lists pricing from $40 per seat."}

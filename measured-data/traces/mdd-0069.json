@@ -1,0 +1,270 @@
+{
+ "case_id": "mdd-0069",
+ "companyId": "lumora-payments",
+ "companyName": "Lumora Payments",
+ "roleTitle": "Group PM, Merchant Risk",
+ "sectionId": "role_swot",
+ "tier": 4,
+ "generatedAt": "2026-10-14T10:00:00Z",
+ "models": {
+  "writer": "strong-model",
+  "verifier": "strong-model",
+  "planner": "mid-model"
+ },
+ "cost": {
+  "usd": 1.62,
+  "modelCalls": 64
+ },
+ "plan": [
+  {
+   "id": "q1",
+   "question": "Research question 1 for role_swot",
+   "answered": true
+  },
+  {
+   "id": "q2",
+   "question": "Research question 2 for role_swot",
+   "answered": true
+  },
+  {
+   "id": "q3",
+   "question": "Research question 3 for role_swot",
+   "answered": true
+  },
+  {
+   "id": "q4",
+   "question": "Research question 4 for role_swot",
+   "answered": true
+  },
+  {
+   "id": "q5",
+   "question": "Research question 5 for role_swot",
+   "answered": true
+  },
+  {
+   "id": "q6",
+   "question": "Research question 6 for role_swot",
+   "answered": true
+  },
+  {
+   "id": "q7",
+   "question": "Research question 7 for role_swot",
+   "answered": true
+  },
+  {
+   "id": "q8",
+   "question": "Research question 8 for role_swot",
+   "answered": false
+  },
+  {
+   "id": "q9",
+   "question": "Research question 9 for role_swot",
+   "answered": false
+  }
+ ],
+ "section": {
+  "id": "role_swot",
+  "title": "Role Swot",
+  "summary": "Role Swot for Lumora Payments.",
+  "claims": [
+   {
+    "id": "c1",
+    "factType": "role",
+    "factKey": "role_swot-role-1",
+    "role": "canonical",
+    "statement": "A strength of the role is direct access to the VP of Product.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s1_c1",
+      "sourceId": "s1",
+      "url": "https://lumorapay.com/role_swot/s1",
+      "quote": "The role reports to the VP of Product.",
+      "publishedAt": "2026-09-15"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Merchant Risk role is worth pursuing."
+   },
+   {
+    "id": "c2",
+    "factType": "risk",
+    "factKey": "role_swot-risk-2",
+    "role": "canonical",
+    "statement": "A risk in the role is unclear ownership after recent reorganizations.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s2_c1",
+      "sourceId": "s2",
+      "url": "https://lumorapay.com/role_swot/s2",
+      "quote": "Several reviewers mention two reorganizations in 18 months.",
+      "publishedAt": "2026-10-02"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Merchant Risk role is worth pursuing."
+   },
+   {
+    "id": "c3",
+    "factType": "strategy",
+    "factKey": "role_swot-strategy-3",
+    "role": "canonical",
+    "statement": "Lumora Payments will likely prioritize retention over new logos in 2026.",
+    "label": "inference",
+    "evidence": [
+     {
+      "chunkId": "s3_c1",
+      "sourceId": "s3",
+      "url": "https://news.example-8.test/role_swot/s3",
+      "quote": "Retention is one of our three priorities for 2026.",
+      "publishedAt": "2026-07-08"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Merchant Risk role is worth pursuing.",
+    "reasoning": "Retention is named as a priority and growth has slowed."
+   },
+   {
+    "id": "c4",
+    "factType": "strategy",
+    "factKey": "role_swot-strategy-4",
+    "role": "canonical",
+    "statement": "The role has the CEO's full backing.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s4_c1",
+      "sourceId": "s4",
+      "url": "https://lumorapay.com/role_swot/s4",
+      "quote": "The role reports to the VP of Product.",
+      "publishedAt": "2026-05-20"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Merchant Risk role is worth pursuing."
+   },
+   {
+    "id": "c5",
+    "factType": "strategy",
+    "factKey": "role_swot-strategy-5",
+    "role": "canonical",
+    "statement": "Lumora Payments says it is entering a period of strong growth.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s5_c1",
+      "sourceId": "s5",
+      "url": "https://news.example-2.test/role_swot/s5",
+      "quote": "We are entering a period of strong, durable growth, the CEO said in the announcement.",
+      "publishedAt": "2026-03-11"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Merchant Risk role is worth pursuing."
+   },
+   {
+    "id": "c6",
+    "factType": "role",
+    "factKey": "role_swot-oq-1",
+    "role": "canonical",
+    "statement": "Who does the Merchant Risk team report to after the 2026 reorganization?",
+    "label": "open_question",
+    "evidence": [],
+    "confidence": "low",
+    "resolvesWith": "Ask the recruiter for the current org chart."
+   }
+  ],
+  "coverage": {
+   "questionsAsked": 9,
+   "questionsAnswered": 7,
+   "chunksRetrieved": 185,
+   "unresolvedQuestions": [
+    "Unresolved question 1",
+    "Unresolved question 2"
+   ],
+   "sufficiency": "partial"
+  },
+  "verification": {
+   "rounds": 2,
+   "claimsChecked": 9,
+   "claimsRejected": 3,
+   "passed": true
+  }
+ },
+ "chunks": {
+  "s1_c1": "Context sentence. The role reports to the VP of Product. Further detail follows.",
+  "s2_c1": "Context sentence. Several reviewers mention two reorganizations in 18 months. Further detail follows.",
+  "s3_c1": "Context sentence. Retention is one of our three priorities for 2026. Further detail follows.",
+  "s4_c1": "Context sentence. The role reports to the VP of Product. Further detail follows.",
+  "s5_c1": "Context sentence. We are entering a period of strong, durable growth, the CEO said in the announcement. Further detail follows."
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://lumorapay.com/role_swot/s1",
+   "title": "Lumora Payments role swot source s1",
+   "publishedAt": "2026-09-15",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s2",
+   "url": "https://lumorapay.com/role_swot/s2",
+   "title": "Lumora Payments role swot source s2",
+   "publishedAt": "2026-10-02",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s3",
+   "url": "https://news.example-8.test/role_swot/s3",
+   "title": "Lumora Payments role swot source s3",
+   "publishedAt": "2026-07-08",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s4",
+   "url": "https://lumorapay.com/role_swot/s4",
+   "title": "Lumora Payments role swot source s4",
+   "publishedAt": "2026-05-20",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s5",
+   "url": "https://news.example-2.test/role_swot/s5",
+   "title": "Lumora Payments role swot source s5",
+   "publishedAt": "2026-03-11",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  }
+ ],
+ "spans": [
+  {
+   "name": "plan",
+   "status": "ok"
+  },
+  {
+   "name": "research",
+   "status": "ok",
+   "iterations": 2,
+   "termination": "answered"
+  },
+  {
+   "name": "write_claims",
+   "status": "ok"
+  },
+  {
+   "name": "verify",
+   "status": "ok",
+   "rounds": 2
+  },
+  {
+   "name": "handoff",
+   "status": "ok"
+  }
+ ],
+ "excerptsOnly": true
+}

@@ -1,0 +1,239 @@
+{
+ "case_id": "mdd-0043",
+ "companyId": "marrow-finch",
+ "companyName": "Marrow & Finch Software",
+ "roleTitle": "Senior PM, Payments Integrations",
+ "sectionId": "role_origin",
+ "tier": 2,
+ "generatedAt": "2026-10-14T10:00:00Z",
+ "models": {
+  "writer": "strong-model",
+  "verifier": "strong-model",
+  "planner": "mid-model"
+ },
+ "cost": {
+  "usd": 1.79,
+  "modelCalls": 59
+ },
+ "plan": [
+  {
+   "id": "q1",
+   "question": "Research question 1 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q2",
+   "question": "Research question 2 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q3",
+   "question": "Research question 3 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q4",
+   "question": "Research question 4 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q5",
+   "question": "Research question 5 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q6",
+   "question": "Research question 6 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q7",
+   "question": "Research question 7 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q8",
+   "question": "Research question 8 for role_origin",
+   "answered": true
+  },
+  {
+   "id": "q9",
+   "question": "Research question 9 for role_origin",
+   "answered": true
+  }
+ ],
+ "section": {
+  "id": "role_origin",
+  "title": "Role Origin",
+  "summary": "Role Origin for Marrow & Finch Software.",
+  "claims": [
+   {
+    "id": "c1",
+    "factType": "role",
+    "factKey": "role_origin-role-1",
+    "role": "canonical",
+    "statement": "The Senior PM, Payments role sits in the company.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s1_c1",
+      "sourceId": "s1",
+      "url": "https://news.example-1.test/role_origin/s1",
+      "quote": "The role sits in the Integrations team and reports to the VP of Product.",
+      "publishedAt": "2026-07-08"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Shows what kind of company Marrow & Finch Software is."
+   },
+   {
+    "id": "c2",
+    "factType": "role",
+    "factKey": "role_origin-role-2",
+    "role": "canonical",
+    "statement": "The Senior PM, Payments role is a vague posting position.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s2_c1",
+      "sourceId": "s2",
+      "url": "https://marrowfinch.com/role_origin/s2",
+      "quote": "This is a vague posting position on the Integrations team.",
+      "publishedAt": "2026-07-08"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Shows what kind of company Marrow & Finch Software is."
+   },
+   {
+    "id": "c3",
+    "factType": "strategy",
+    "factKey": "role_origin-strategy-3",
+    "role": "canonical",
+    "statement": "Marrow & Finch Software will likely prioritize retention over new logos in 2026.",
+    "label": "inference",
+    "evidence": [
+     {
+      "chunkId": "s3_c1",
+      "sourceId": "s3",
+      "url": "https://marrowfinch.com/role_origin/s3",
+      "quote": "Retention is one of our three priorities for 2026.",
+      "publishedAt": "2026-09-15"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Shows what kind of company Marrow & Finch Software is.",
+    "reasoning": "Retention is named as a priority and growth has slowed."
+   },
+   {
+    "id": "c4",
+    "factType": "risk",
+    "factKey": "role_origin-risk-4",
+    "role": "canonical",
+    "statement": "Marrow & Finch Software is likely to cut prices next year, which suggests margin pressure.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s4_c1",
+      "sourceId": "s4",
+      "url": "https://marrowfinch.com/role_origin/s4",
+      "quote": "Two competitors cut list prices this year.",
+      "publishedAt": "2026-10-02"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Shows what kind of company Marrow & Finch Software is."
+   },
+   {
+    "id": "c5",
+    "factType": "role",
+    "factKey": "role_origin-oq-1",
+    "role": "canonical",
+    "statement": "Who does the Integrations team report to after the 2026 reorganization?",
+    "label": "open_question",
+    "evidence": [],
+    "confidence": "low",
+    "resolvesWith": "Ask the recruiter for the current org chart."
+   }
+  ],
+  "coverage": {
+   "questionsAsked": 9,
+   "questionsAnswered": 9,
+   "chunksRetrieved": 80,
+   "unresolvedQuestions": [],
+   "sufficiency": "strong"
+  },
+  "verification": {
+   "rounds": 1,
+   "claimsChecked": 5,
+   "claimsRejected": 0,
+   "passed": true
+  }
+ },
+ "chunks": {
+  "s1_c1": "Context sentence. The role sits in the Integrations team and reports to the VP of Product. Further detail follows.",
+  "s2_c1": "Context sentence. This is a vague posting position on the Integrations team. Further detail follows.",
+  "s3_c1": "Context sentence. Retention is one of our three priorities for 2026. Further detail follows.",
+  "s4_c1": "Context sentence. Two competitors cut list prices this year. Further detail follows."
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://news.example-1.test/role_origin/s1",
+   "title": "Marrow & Finch Software role origin source s1",
+   "publishedAt": "2026-07-08",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s2",
+   "url": "https://marrowfinch.com/role_origin/s2",
+   "title": "Marrow & Finch Software role origin source s2",
+   "publishedAt": "2026-07-08",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s3",
+   "url": "https://marrowfinch.com/role_origin/s3",
+   "title": "Marrow & Finch Software role origin source s3",
+   "publishedAt": "2026-09-15",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s4",
+   "url": "https://marrowfinch.com/role_origin/s4",
+   "title": "Marrow & Finch Software role origin source s4",
+   "publishedAt": "2026-10-02",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  }
+ ],
+ "spans": [
+  {
+   "name": "plan",
+   "status": "ok"
+  },
+  {
+   "name": "research",
+   "status": "ok",
+   "iterations": 2,
+   "termination": "answered"
+  },
+  {
+   "name": "write_claims",
+   "status": "ok"
+  },
+  {
+   "name": "verify",
+   "status": "ok",
+   "rounds": 1
+  },
+  {
+   "name": "handoff",
+   "status": "ok"
+  }
+ ],
+ "excerptsOnly": true
+}

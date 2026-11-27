@@ -1,0 +1,239 @@
+{
+ "case_id": "mdd-0008",
+ "companyId": "lumora-payments",
+ "companyName": "Lumora Payments",
+ "roleTitle": "Group PM, Merchant Risk",
+ "sectionId": "stated_direction",
+ "tier": 1,
+ "generatedAt": "2026-10-14T10:00:00Z",
+ "models": {
+  "writer": "strong-model",
+  "verifier": "strong-model",
+  "planner": "mid-model"
+ },
+ "cost": {
+  "usd": 1.48,
+  "modelCalls": 53
+ },
+ "plan": [
+  {
+   "id": "q1",
+   "question": "Research question 1 for stated_direction",
+   "answered": true
+  },
+  {
+   "id": "q2",
+   "question": "Research question 2 for stated_direction",
+   "answered": true
+  },
+  {
+   "id": "q3",
+   "question": "Research question 3 for stated_direction",
+   "answered": true
+  },
+  {
+   "id": "q4",
+   "question": "Research question 4 for stated_direction",
+   "answered": true
+  },
+  {
+   "id": "q5",
+   "question": "Research question 5 for stated_direction",
+   "answered": true
+  },
+  {
+   "id": "q6",
+   "question": "Research question 6 for stated_direction",
+   "answered": true
+  },
+  {
+   "id": "q7",
+   "question": "Research question 7 for stated_direction",
+   "answered": true
+  },
+  {
+   "id": "q8",
+   "question": "Research question 8 for stated_direction",
+   "answered": true
+  },
+  {
+   "id": "q9",
+   "question": "Research question 9 for stated_direction",
+   "answered": true
+  }
+ ],
+ "section": {
+  "id": "stated_direction",
+  "title": "Stated Direction",
+  "summary": "Stated Direction for Lumora Payments.",
+  "claims": [
+   {
+    "id": "c1",
+    "factType": "strategy",
+    "factKey": "stated_direction-strategy-1",
+    "role": "canonical",
+    "statement": "Lumora Payments lists AI features as one of three priorities for 2026.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s1_c1",
+      "sourceId": "s1",
+      "url": "https://news.example-7.test/stated_direction/s1",
+      "quote": "AI-assisted workflows are one of our three priorities for 2026, alongside retention and margin.",
+      "publishedAt": "2026-05-20"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Merchant Risk role is worth pursuing."
+   },
+   {
+    "id": "c2",
+    "factType": "leadership",
+    "factKey": "stated_direction-leadership-2",
+    "role": "canonical",
+    "statement": "Lumora Payments named a new Chief Product Officer in 2026.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s2_c1",
+      "sourceId": "s2",
+      "url": "https://lumorapay.com/stated_direction/s2",
+      "quote": "Lumora Payments named a new Chief Product Officer this year, reporting to the CEO.",
+      "publishedAt": "2026-03-11"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Merchant Risk role is worth pursuing."
+   },
+   {
+    "id": "c3",
+    "factType": "strategy",
+    "factKey": "stated_direction-strategy-3",
+    "role": "canonical",
+    "statement": "Lumora Payments is expanding aggressively into Europe.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s3_c1",
+      "sourceId": "s3",
+      "url": "https://news.example-8.test/stated_direction/s3",
+      "quote": "We are expanding aggressively into Europe this year.",
+      "publishedAt": "2023-08-21"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Merchant Risk role is worth pursuing."
+   },
+   {
+    "id": "c4",
+    "factType": "strategy",
+    "factKey": "stated_direction-strategy-4",
+    "role": "canonical",
+    "statement": "Lumora Payments will likely prioritize retention over new logos in 2026.",
+    "label": "inference",
+    "evidence": [
+     {
+      "chunkId": "s4_c1",
+      "sourceId": "s4",
+      "url": "https://news.example-6.test/stated_direction/s4",
+      "quote": "Retention is one of our three priorities for 2026.",
+      "publishedAt": "2026-07-08"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Merchant Risk role is worth pursuing.",
+    "reasoning": "Retention is named as a priority and growth has slowed."
+   },
+   {
+    "id": "c5",
+    "factType": "role",
+    "factKey": "stated_direction-oq-1",
+    "role": "canonical",
+    "statement": "Who does the Merchant Risk team report to after the 2026 reorganization?",
+    "label": "open_question",
+    "evidence": [],
+    "confidence": "low",
+    "resolvesWith": "Ask the recruiter for the current org chart."
+   }
+  ],
+  "coverage": {
+   "questionsAsked": 9,
+   "questionsAnswered": 9,
+   "chunksRetrieved": 108,
+   "unresolvedQuestions": [],
+   "sufficiency": "strong"
+  },
+  "verification": {
+   "rounds": 1,
+   "claimsChecked": 5,
+   "claimsRejected": 0,
+   "passed": true
+  }
+ },
+ "chunks": {
+  "s1_c1": "Context sentence. AI-assisted workflows are one of our three priorities for 2026, alongside retention and margin. Further detail follows.",
+  "s2_c1": "Context sentence. Lumora Payments named a new Chief Product Officer this year, reporting to the CEO. Further detail follows.",
+  "s3_c1": "Context sentence. We are expanding aggressively into Europe this year. Further detail follows.",
+  "s4_c1": "Context sentence. Retention is one of our three priorities for 2026. Further detail follows."
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://news.example-7.test/stated_direction/s1",
+   "title": "Lumora Payments stated direction source s1",
+   "publishedAt": "2026-05-20",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s2",
+   "url": "https://lumorapay.com/stated_direction/s2",
+   "title": "Lumora Payments stated direction source s2",
+   "publishedAt": "2026-03-11",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s3",
+   "url": "https://news.example-8.test/stated_direction/s3",
+   "title": "Lumora Payments stated direction source s3",
+   "publishedAt": "2023-08-21",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s4",
+   "url": "https://news.example-6.test/stated_direction/s4",
+   "title": "Lumora Payments stated direction source s4",
+   "publishedAt": "2026-07-08",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  }
+ ],
+ "spans": [
+  {
+   "name": "plan",
+   "status": "ok"
+  },
+  {
+   "name": "research",
+   "status": "ok",
+   "iterations": 2,
+   "termination": "answered"
+  },
+  {
+   "name": "write_claims",
+   "status": "ok"
+  },
+  {
+   "name": "verify",
+   "status": "ok",
+   "rounds": 1
+  },
+  {
+   "name": "handoff",
+   "status": "ok"
+  }
+ ],
+ "excerptsOnly": true
+}

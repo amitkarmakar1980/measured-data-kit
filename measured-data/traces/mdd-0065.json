@@ -1,0 +1,251 @@
+{
+ "case_id": "mdd-0065",
+ "companyId": "okafor-grid",
+ "companyName": "Okafor Grid Analytics",
+ "roleTitle": "Head of Product",
+ "sectionId": "role_scope",
+ "tier": 3,
+ "generatedAt": "2026-10-14T10:00:00Z",
+ "models": {
+  "writer": "strong-model",
+  "verifier": "strong-model",
+  "planner": "mid-model"
+ },
+ "cost": {
+  "usd": 1.77,
+  "modelCalls": 53
+ },
+ "plan": [
+  {
+   "id": "q1",
+   "question": "Research question 1 for role_scope",
+   "answered": true
+  },
+  {
+   "id": "q2",
+   "question": "Research question 2 for role_scope",
+   "answered": true
+  },
+  {
+   "id": "q3",
+   "question": "Research question 3 for role_scope",
+   "answered": true
+  },
+  {
+   "id": "q4",
+   "question": "Research question 4 for role_scope",
+   "answered": true
+  },
+  {
+   "id": "q5",
+   "question": "Research question 5 for role_scope",
+   "answered": false
+  },
+  {
+   "id": "q6",
+   "question": "Research question 6 for role_scope",
+   "answered": false
+  },
+  {
+   "id": "q7",
+   "question": "Research question 7 for role_scope",
+   "answered": false
+  },
+  {
+   "id": "q8",
+   "question": "Research question 8 for role_scope",
+   "answered": false
+  },
+  {
+   "id": "q9",
+   "question": "Research question 9 for role_scope",
+   "answered": false
+  },
+  {
+   "id": "q10",
+   "question": "Research question 10 for role_scope",
+   "answered": false
+  }
+ ],
+ "section": {
+  "id": "role_scope",
+  "title": "Role Scope",
+  "summary": "Role Scope for Okafor Grid Analytics.",
+  "claims": [
+   {
+    "id": "c1",
+    "factType": "role",
+    "factKey": "role_scope-role-1",
+    "role": "canonical",
+    "statement": "The role owns the Product roadmap.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s1_c1",
+      "sourceId": "s1",
+      "url": "https://news.example-6.test/role_scope/s1",
+      "quote": "You will own the Product roadmap and work with engineering and design.",
+      "publishedAt": "2026-09-15"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Product role is worth pursuing."
+   },
+   {
+    "id": "c2",
+    "factType": "role",
+    "factKey": "role_scope-role-2",
+    "role": "canonical",
+    "statement": "The role is measured on adoption of Product features.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s2_c1",
+      "sourceId": "s2",
+      "url": "https://news.example-6.test/role_scope/s2",
+      "quote": "Success in this role is measured by adoption of Product features.",
+      "publishedAt": null
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Product role is worth pursuing."
+   },
+   {
+    "id": "c3",
+    "factType": "strategy",
+    "factKey": "role_scope-strategy-3",
+    "role": "canonical",
+    "statement": "Okafor Grid Analytics is expanding aggressively into Europe.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s3_c1",
+      "sourceId": "s3",
+      "url": "https://news.example-1.test/role_scope/s3",
+      "quote": "We are expanding aggressively into Europe this year.",
+      "publishedAt": "2023-02-14"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Product role is worth pursuing."
+   },
+   {
+    "id": "c4",
+    "factType": "strategy",
+    "factKey": "role_scope-strategy-4",
+    "role": "canonical",
+    "statement": "Okafor Grid Analytics will likely prioritize retention over new logos in 2026.",
+    "label": "inference",
+    "evidence": [
+     {
+      "chunkId": "s4_c1",
+      "sourceId": "s4",
+      "url": "https://news.example-3.test/role_scope/s4",
+      "quote": "Retention is one of our three priorities for 2026.",
+      "publishedAt": "2026-07-08"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Product role is worth pursuing.",
+    "reasoning": "Retention is named as a priority and growth has slowed."
+   },
+   {
+    "id": "c5",
+    "factType": "role",
+    "factKey": "role_scope-oq-1",
+    "role": "canonical",
+    "statement": "Who does the Product team report to after the 2026 reorganization?",
+    "label": "open_question",
+    "evidence": [],
+    "confidence": "low",
+    "resolvesWith": "Ask the recruiter for the current org chart."
+   }
+  ],
+  "coverage": {
+   "questionsAsked": 10,
+   "questionsAnswered": 4,
+   "chunksRetrieved": 80,
+   "unresolvedQuestions": [
+    "Unresolved question 1",
+    "Unresolved question 2",
+    "Unresolved question 3",
+    "Unresolved question 4",
+    "Unresolved question 5",
+    "Unresolved question 6"
+   ],
+   "sufficiency": "thin"
+  },
+  "verification": {
+   "rounds": 2,
+   "claimsChecked": 5,
+   "claimsRejected": 0,
+   "passed": true
+  }
+ },
+ "chunks": {
+  "s1_c1": "Context sentence. You will own the Product roadmap and work with engineering and design. Further detail follows.",
+  "s2_c1": "Context sentence. Success in this role is measured by adoption of Product features. Further detail follows.",
+  "s3_c1": "Context sentence. We are expanding aggressively into Europe this year. Further detail follows.",
+  "s4_c1": "Context sentence. Retention is one of our three priorities for 2026. Further detail follows."
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://news.example-6.test/role_scope/s1",
+   "title": "Okafor Grid Analytics role scope source s1",
+   "publishedAt": "2026-09-15",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s2",
+   "url": "https://news.example-6.test/role_scope/s2",
+   "title": "Okafor Grid Analytics role scope source s2",
+   "publishedAt": null,
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s3",
+   "url": "https://news.example-1.test/role_scope/s3",
+   "title": "Okafor Grid Analytics role scope source s3",
+   "publishedAt": "2023-02-14",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s4",
+   "url": "https://news.example-3.test/role_scope/s4",
+   "title": "Okafor Grid Analytics role scope source s4",
+   "publishedAt": "2026-07-08",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  }
+ ],
+ "spans": [
+  {
+   "name": "plan",
+   "status": "ok"
+  },
+  {
+   "name": "research",
+   "status": "ok",
+   "iterations": 2,
+   "termination": "no_new_sources"
+  },
+  {
+   "name": "write_claims",
+   "status": "ok"
+  },
+  {
+   "name": "verify",
+   "status": "ok",
+   "rounds": 2
+  },
+  {
+   "name": "handoff",
+   "status": "ok"
+  }
+ ],
+ "excerptsOnly": true
+}

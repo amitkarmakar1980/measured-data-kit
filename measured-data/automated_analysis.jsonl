@@ -1,0 +1,90 @@
+{"case_id": "mdd-0001", "flagged_modes": []}
+{"case_id": "mdd-0002", "flagged_modes": ["stale_as_current", "overstates_quote"]}
+{"case_id": "mdd-0003", "flagged_modes": ["repeats_owned_fact"]}
+{"case_id": "mdd-0004", "flagged_modes": []}
+{"case_id": "mdd-0005", "flagged_modes": ["thin_as_complete", "formatting_inconsistency"]}
+{"case_id": "mdd-0006", "flagged_modes": ["thin_as_complete"]}
+{"case_id": "mdd-0007", "flagged_modes": ["overstates_quote", "repeats_owned_fact"]}
+{"case_id": "mdd-0008", "flagged_modes": []}
+{"case_id": "mdd-0009", "flagged_modes": ["repeats_owned_fact"]}
+{"case_id": "mdd-0010", "flagged_modes": ["overstates_quote"]}
+{"case_id": "mdd-0011", "flagged_modes": ["repeats_owned_fact", "formatting_inconsistency"]}
+{"case_id": "mdd-0012", "flagged_modes": ["overstates_quote"]}
+{"case_id": "mdd-0013", "flagged_modes": ["inference_labelled_fact"]}
+{"case_id": "mdd-0014", "flagged_modes": ["thin_as_complete", "repeats_owned_fact", "inference_labelled_fact"]}
+{"case_id": "mdd-0015", "flagged_modes": ["formatting_inconsistency"]}
+{"case_id": "mdd-0016", "flagged_modes": ["formatting_inconsistency"]}
+{"case_id": "mdd-0017", "flagged_modes": ["stale_as_current"]}
+{"case_id": "mdd-0018", "flagged_modes": []}
+{"case_id": "mdd-0019", "flagged_modes": ["thin_as_complete", "overstates_quote"]}
+{"case_id": "mdd-0020", "flagged_modes": []}
+{"case_id": "mdd-0021", "flagged_modes": []}
+{"case_id": "mdd-0022", "flagged_modes": ["inference_labelled_fact"]}
+{"case_id": "mdd-0023", "flagged_modes": ["repeats_owned_fact"]}
+{"case_id": "mdd-0024", "flagged_modes": []}
+{"case_id": "mdd-0025", "flagged_modes": []}
+{"case_id": "mdd-0026", "flagged_modes": ["repeats_owned_fact"]}
+{"case_id": "mdd-0027", "flagged_modes": ["formatting_inconsistency"]}
+{"case_id": "mdd-0028", "flagged_modes": ["thin_as_complete", "overstates_quote"]}
+{"case_id": "mdd-0029", "flagged_modes": ["contradicts_upstream"]}
+{"case_id": "mdd-0030", "flagged_modes": ["repeats_owned_fact"]}
+{"case_id": "mdd-0031", "flagged_modes": ["contradicts_upstream"]}
+{"case_id": "mdd-0032", "flagged_modes": []}
+{"case_id": "mdd-0033", "flagged_modes": ["thin_as_complete", "overstates_quote", "repeats_owned_fact", "missing_obvious_entity"]}
+{"case_id": "mdd-0034", "flagged_modes": ["formatting_inconsistency"]}
+{"case_id": "mdd-0035", "flagged_modes": ["thin_as_complete", "repeats_owned_fact"]}
+{"case_id": "mdd-0036", "flagged_modes": []}
+{"case_id": "mdd-0037", "flagged_modes": []}
+{"case_id": "mdd-0038", "flagged_modes": ["contradicts_upstream"]}
+{"case_id": "mdd-0039", "flagged_modes": []}
+{"case_id": "mdd-0040", "flagged_modes": ["repeats_owned_fact"]}
+{"case_id": "mdd-0041", "flagged_modes": []}
+{"case_id": "mdd-0042", "flagged_modes": ["overstates_quote"]}
+{"case_id": "mdd-0043", "flagged_modes": ["inference_labelled_fact"]}
+{"case_id": "mdd-0044", "flagged_modes": []}
+{"case_id": "mdd-0045", "flagged_modes": ["inference_labelled_fact"]}
+{"case_id": "mdd-0046", "flagged_modes": ["thin_as_complete"]}
+{"case_id": "mdd-0047", "flagged_modes": []}
+{"case_id": "mdd-0048", "flagged_modes": ["repeats_owned_fact", "formatting_inconsistency"]}
+{"case_id": "mdd-0049", "flagged_modes": ["thin_as_complete"]}
+{"case_id": "mdd-0050", "flagged_modes": ["thin_as_complete"]}
+{"case_id": "mdd-0051", "flagged_modes": []}
+{"case_id": "mdd-0052", "flagged_modes": []}
+{"case_id": "mdd-0053", "flagged_modes": ["overstates_quote"]}
+{"case_id": "mdd-0054", "flagged_modes": ["stale_as_current", "missing_obvious_entity"]}
+{"case_id": "mdd-0055", "flagged_modes": ["thin_as_complete"]}
+{"case_id": "mdd-0056", "flagged_modes": ["inference_labelled_fact"]}
+{"case_id": "mdd-0057", "flagged_modes": []}
+{"case_id": "mdd-0058", "flagged_modes": []}
+{"case_id": "mdd-0059", "flagged_modes": ["inference_labelled_fact"]}
+{"case_id": "mdd-0060", "flagged_modes": ["overstates_quote", "repeats_owned_fact", "formatting_inconsistency"]}
+{"case_id": "mdd-0061", "flagged_modes": []}
+{"case_id": "mdd-0062", "flagged_modes": ["thin_as_complete", "repeats_owned_fact", "quote_not_verbatim"]}
+{"case_id": "mdd-0063", "flagged_modes": ["thin_as_complete", "overstates_quote"]}
+{"case_id": "mdd-0064", "flagged_modes": ["thin_as_complete"]}
+{"case_id": "mdd-0065", "flagged_modes": ["stale_as_current", "thin_as_complete"]}
+{"case_id": "mdd-0066", "flagged_modes": ["contradicts_upstream"]}
+{"case_id": "mdd-0067", "flagged_modes": ["stale_as_current", "inference_labelled_fact", "formatting_inconsistency"]}
+{"case_id": "mdd-0068", "flagged_modes": ["stale_as_current", "repeats_owned_fact"]}
+{"case_id": "mdd-0069", "flagged_modes": ["overstates_quote"]}
+{"case_id": "mdd-0070", "flagged_modes": ["repeats_owned_fact"]}
+{"case_id": "mdd-0071", "flagged_modes": ["quote_not_verbatim"]}
+{"case_id": "mdd-0072", "flagged_modes": ["thin_as_complete"]}
+{"case_id": "mdd-0073", "flagged_modes": ["stale_as_current", "inference_labelled_fact", "contradicts_upstream"]}
+{"case_id": "mdd-0074", "flagged_modes": []}
+{"case_id": "mdd-0075", "flagged_modes": ["contradicts_upstream", "formatting_inconsistency"]}
+{"case_id": "mdd-0076", "flagged_modes": []}
+{"case_id": "mdd-0077", "flagged_modes": ["thin_as_complete", "overstates_quote", "missing_obvious_entity", "formatting_inconsistency"]}
+{"case_id": "mdd-0078", "flagged_modes": []}
+{"case_id": "mdd-0079", "flagged_modes": ["contradicts_upstream", "quote_not_verbatim"]}
+{"case_id": "mdd-0080", "flagged_modes": ["contradicts_upstream", "formatting_inconsistency"]}
+{"case_id": "mdd-0081", "flagged_modes": ["inference_labelled_fact"]}
+{"case_id": "mdd-0082", "flagged_modes": ["overstates_quote", "repeats_owned_fact"]}
+{"case_id": "mdd-0083", "flagged_modes": ["overstates_quote", "formatting_inconsistency"]}
+{"case_id": "mdd-0084", "flagged_modes": ["overstates_quote"]}
+{"case_id": "mdd-0085", "flagged_modes": []}
+{"case_id": "mdd-0086", "flagged_modes": []}
+{"case_id": "mdd-0087", "flagged_modes": ["overstates_quote"]}
+{"case_id": "mdd-0088", "flagged_modes": ["thin_as_complete"]}
+{"case_id": "mdd-0089", "flagged_modes": ["formatting_inconsistency"]}
+{"case_id": "mdd-0090", "flagged_modes": ["thin_as_complete", "inference_labelled_fact"]}

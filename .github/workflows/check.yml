@@ -1,0 +1,38 @@
+name: check-kit
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  exercises:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install requirements
+        run: pip install -r requirements.txt
+      - name: Setup check prints 445
+        run: test "$(python exercises/ch00_check_setup.py)" = "445"
+      - name: Run every offline exercise
+        run: |
+          for f in exercises/ch*.py; do
+            case "$f" in
+              *ch06_viewer.py) python -m py_compile "$f" ;;
+              *) echo "== $f"; python "$f" > /dev/null ;;
+            esac
+          done
+      - name: Chapter 18 tests fail exactly as the book describes (37 failed, 204 passed)
+        run: |
+          set +e
+          out=$(pytest -q -p no:cacheprovider exercises/test_ch18_gates.py | tail -1)
+          echo "$out"
+          echo "$out" | grep -q "37 failed, 204 passed"
+      - name: Dataset regenerates byte for byte
+        run: |
+          python gen/generate.py
+          git diff --exit-code -- measured-data
+      - name: Book numbers match
+        run: python gen/numbers.py | diff - gen/expected_numbers.txt

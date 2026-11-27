@@ -1,0 +1,214 @@
+{
+ "case_id": "mdd-0074",
+ "companyId": "tessaly-labs",
+ "companyName": "Tessaly Labs",
+ "roleTitle": "Director, Platform",
+ "sectionId": "operating_culture",
+ "tier": 1,
+ "generatedAt": "2026-10-14T10:00:00Z",
+ "models": {
+  "writer": "strong-model",
+  "verifier": "strong-model",
+  "planner": "mid-model"
+ },
+ "cost": {
+  "usd": 1.28,
+  "modelCalls": 48
+ },
+ "plan": [
+  {
+   "id": "q1",
+   "question": "Research question 1 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q2",
+   "question": "Research question 2 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q3",
+   "question": "Research question 3 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q4",
+   "question": "Research question 4 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q5",
+   "question": "Research question 5 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q6",
+   "question": "Research question 6 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q7",
+   "question": "Research question 7 for operating_culture",
+   "answered": true
+  },
+  {
+   "id": "q8",
+   "question": "Research question 8 for operating_culture",
+   "answered": false
+  },
+  {
+   "id": "q9",
+   "question": "Research question 9 for operating_culture",
+   "answered": false
+  }
+ ],
+ "section": {
+  "id": "operating_culture",
+  "title": "Operating Culture",
+  "summary": "Operating Culture for Tessaly Labs.",
+  "claims": [
+   {
+    "id": "c1",
+    "factType": "culture",
+    "factKey": "operating_culture-culture-1",
+    "role": "canonical",
+    "statement": "Tessaly Labs describes itself as a written-memo culture.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s1_c1",
+      "sourceId": "s1",
+      "url": "https://news.example-6.test/operating_culture/s1",
+      "quote": "We make decisions in writing; most proposals start as a two-page memo.",
+      "publishedAt": "2026-03-11"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Platform role is worth pursuing."
+   },
+   {
+    "id": "c2",
+    "factType": "culture",
+    "factKey": "operating_culture-culture-2",
+    "role": "canonical",
+    "statement": "Employee reviews mention frequent reorganizations at Tessaly Labs.",
+    "label": "fact",
+    "evidence": [
+     {
+      "chunkId": "s2_c1",
+      "sourceId": "s2",
+      "url": "https://news.example-5.test/operating_culture/s2",
+      "quote": "Several reviewers mention two reorganizations in 18 months.",
+      "publishedAt": "2026-05-20"
+     }
+    ],
+    "confidence": "high",
+    "soWhat": "Bears on whether the Platform role is worth pursuing."
+   },
+   {
+    "id": "c3",
+    "factType": "strategy",
+    "factKey": "operating_culture-strategy-3",
+    "role": "canonical",
+    "statement": "Tessaly Labs will likely prioritize retention over new logos in 2026.",
+    "label": "inference",
+    "evidence": [
+     {
+      "chunkId": "s3_c1",
+      "sourceId": "s3",
+      "url": "https://tessaly.ai/operating_culture/s3",
+      "quote": "Retention is one of our three priorities for 2026.",
+      "publishedAt": "2026-05-20"
+     }
+    ],
+    "confidence": "medium",
+    "soWhat": "Bears on whether the Platform role is worth pursuing.",
+    "reasoning": "Retention is named as a priority and growth has slowed."
+   },
+   {
+    "id": "c4",
+    "factType": "role",
+    "factKey": "operating_culture-oq-1",
+    "role": "canonical",
+    "statement": "Who does the Platform team report to after the 2026 reorganization?",
+    "label": "open_question",
+    "evidence": [],
+    "confidence": "low",
+    "resolvesWith": "Ask the recruiter for the current org chart."
+   }
+  ],
+  "coverage": {
+   "questionsAsked": 9,
+   "questionsAnswered": 7,
+   "chunksRetrieved": 60,
+   "unresolvedQuestions": [
+    "Unresolved question 1",
+    "Unresolved question 2"
+   ],
+   "sufficiency": "partial"
+  },
+  "verification": {
+   "rounds": 3,
+   "claimsChecked": 6,
+   "claimsRejected": 2,
+   "passed": true
+  }
+ },
+ "chunks": {
+  "s1_c1": "Context sentence. We make decisions in writing; most proposals start as a two-page memo. Further detail follows.",
+  "s2_c1": "Context sentence. Several reviewers mention two reorganizations in 18 months. Further detail follows.",
+  "s3_c1": "Context sentence. Retention is one of our three priorities for 2026. Further detail follows."
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://news.example-6.test/operating_culture/s1",
+   "title": "Tessaly Labs operating culture source s1",
+   "publishedAt": "2026-03-11",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s2",
+   "url": "https://news.example-5.test/operating_culture/s2",
+   "title": "Tessaly Labs operating culture source s2",
+   "publishedAt": "2026-05-20",
+   "primary": false,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  },
+  {
+   "id": "s3",
+   "url": "https://tessaly.ai/operating_culture/s3",
+   "title": "Tessaly Labs operating culture source s3",
+   "publishedAt": "2026-05-20",
+   "primary": true,
+   "fetchedAt": "2026-10-14T10:00:00Z"
+  }
+ ],
+ "spans": [
+  {
+   "name": "plan",
+   "status": "ok"
+  },
+  {
+   "name": "research",
+   "status": "ok",
+   "iterations": 1,
+   "termination": "answered"
+  },
+  {
+   "name": "write_claims",
+   "status": "ok"
+  },
+  {
+   "name": "verify",
+   "status": "ok",
+   "rounds": 3
+  },
+  {
+   "name": "handoff",
+   "status": "ok"
+  }
+ ],
+ "excerptsOnly": true
+}

@@ -1,0 +1,6 @@
+{
+ "n_traces": 60,
+ "repeats_owned_fact_after_prompt_fix": 11,
+ "generic_role_blind_after_prompt_fix": 3,
+ "missing_obvious_entity_after_retrieval_fix": 4
+}
