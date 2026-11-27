@@ -1,10 +1,45 @@
 # Measured: exercise kit
 
-Data and scripts for the exercises in *Measured: Evaluating LLM Products by Building One*, a book that teaches product managers to evaluate LLM products by building one: the Company Deep Dive Engine.
-
-Everything in this repository is synthetic. The 10 companies are fictional and no third-party text is reproduced. Almost every exercise runs offline, with no API key and no cost.
-
 [![check-kit](https://github.com/amitkarmakar1980/measured-data-kit/actions/workflows/check.yml/badge.svg)](https://github.com/amitkarmakar1980/measured-data-kit/actions/workflows/check.yml)
+
+This repository holds the data and runnable exercises for *Measured: Evaluating LLM Products by Building One*, a book about evaluating LLM (large language model) products. The book takes a body of evaluation practice that already exists and works through it on one real product, from a blank repository to a system whose quality is measured, gated in CI and monitored. Everything here is synthetic, so you can run every exercise on your own computer with no API key and no cost.
+
+## Where the ideas come from
+
+Most of what the book teaches about evaluation comes from Hamel Husain and Shreya Shankar. Since 2024 they have written about how teams actually improve LLM products. Their core argument is that teams should read their own traces, name the specific ways the product fails, count them and build the cheapest check that catches each one. Generic scores and rubrics written before anyone has looked at real outputs are what they argue against. The main sources:
+
+- Husain, H. (2024). [Your AI product needs evals](https://hamel.dev/blog/posts/evals/). The three levels of evaluation, with the Rechat case.
+- Husain, H. (2024). [Using LLM-as-a-judge for evaluation: A complete guide](https://hamel.dev/blog/posts/llm-judge/). How to build an LLM judge and check it against a domain expert.
+- Husain, H. (2025). [A field guide to rapidly improving AI products](https://hamel.dev/blog/posts/field-guide/). Error analysis, data viewers, synthetic data and binary pass or fail judgments.
+- Husain, H., & Shankar, S. (2026). [AI evals: Everything you need to know](https://hamel.dev/blog/posts/evals-faq/). The FAQ: 61 questions and answers that the book cites more than any other source.
+- Husain, H. (2026). ["It's hard to eval" is a product smell](https://hamel.dev/blog/posts/eval-smell/). Redesigning an output so it can be checked.
+- Husain, H. (2026). [The revenge of the data scientist](https://hamel.dev/blog/posts/revenge/). Common evaluation pitfalls, and treating an LLM judge as a classifier.
+- Saha, A., & Husain, H. (2026). [Do automated evals work?](https://parlance-labs.com/blog/posts/auto-evals/index.html) What automated error analysis finds, and what it misses.
+- Shankar, S., Zamfirescu-Pereira, J. D., Hartmann, B., Parameswaran, A. G., & Arawjo, I. (2024). [Who validates the validators?](https://doi.org/10.1145/3654777.3676450) The research behind criteria drift: people work out what "good" means by grading outputs.
+
+The book also draws on Husain and Shankar's [evals skills](https://github.com/ai-evals-course/evals-skills) and on the practitioner cases they documented, including Rechat, Honeycomb, NurtureBoss and Nova Escola. Where the book goes past these sources, for example into statistics they do not cover, it marks that material as its own. This repository is an independent companion to the book and is not affiliated with those authors.
+
+## The project the book builds
+
+Those sources explain the method with short examples from many products. What a learner rarely gets is one product followed all the way through, with every evaluation decision visible and the product changing because of what each evaluation found. The book supplies that, using a project I built outside of work: the [Company Deep Dive Engine](https://github.com/amitkarmakar1980/rag-company-deep-dive/tree/v2-architecture).
+
+**Why the Deep Dive exists.** A senior candidate weighing one specific role needs to understand the company and the role before deciding whether to pursue it: what the business is, where it is heading, what the role really owns and what could go wrong. Assembling that by hand takes hours, and the result is uneven. The Deep Dive takes a company name, a role and optionally the job posting, and returns a grounded brief. The bar I set for it has two parts. It has to be more useful than what the candidate could put together in an hour, and it must never be confidently wrong, because the candidate may repeat what it says in an interview.
+
+**Why it needed evals.** The first version was one large prompt that wrote the whole brief from 8 fixed searches. It read well in a demo, and it had five problems: shallow, generic analysis; missing or wrong facts; confident fabrication; fixes that did not stick; and summaries that contradicted each other. Every prompt change was a guess, and every regression was invisible. The conclusion I wrote in the project's README became the thesis of the book: the first version could not be measured, so it could not be improved.
+
+The second version was redesigned around evaluation. The brief became a set of claims, each labeled fact, inference or open question, each carrying a verbatim quote from its source, so every sentence can be checked. Then the product changed because of what the evaluations found. Retrieval gained keyword search, a reranker and a date filter because the retrieval eval showed what was being missed. The twelve sections became a dependency graph because stage-level checks showed errors compounding from one section into the next. And twelve detailed scoring rubrics I had written before reading any output were retired, because the data showed most of their criteria never applied. The book tells that story as the method in action, including the mistakes.
+
+## What is in this repository
+
+The exercises use a synthetic version of the Deep Dive's data: traces, claims and labels for 10 fictional companies, built so that every number in the book can be recomputed from it. You will:
+
+- read traces and run error analysis on 90 of them (chapters 5 to 8)
+- write code checks and measure retrieval on its own (chapters 9 to 11)
+- build an LLM judge and validate it like a classifier, with intervals (chapters 12 and 13)
+- measure a multi-stage system stage by stage, test whether confidence labels mean anything, and compare two models fairly (chapters 15 to 17)
+- design CI checks, monitoring, safety checks and an experiment plan (chapters 18 to 21)
+
+The companies are fictional and no third-party text is reproduced.
 
 ## Get started
 
@@ -155,7 +190,7 @@ A GitHub Actions workflow runs all of this on every push: the setup check, every
 
 ## Credits
 
-The evaluation method the book teaches comes from Hamel Husain and Shreya Shankar's writing on AI evals, and from Shankar and colleagues' research on criteria drift. The book cites each source where it is used. This repository holds only the synthetic exercise material.
+The evaluation method comes from Hamel Husain and Shreya Shankar, as cited in [Where the ideas come from](#where-the-ideas-come-from). The book cites each source where it is used. This repository holds only the synthetic exercise material.
 
 ## License
 
